@@ -12,13 +12,6 @@ try_source() {
     test -f "$1" && source "$1"
 }
 
-# clashctl START
-# 加载 clashctl 命令
-try_source /home/kewuaa/clashctl/scripts/cmd/clashctl.sh
-# 新开 shell 时自动开启代理环境
-watch_proxy
-# clashctl END
-
 # Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc.
 # Initialization code that may require console input (password prompts, [y/n]
 # confirmations, etc.) must go above this block; everything else may go below.
