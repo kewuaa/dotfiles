@@ -12,7 +12,7 @@ sele_border="ffc777ff"
 
 MEW_PARAMS=(
     "-i"
-    "-c"
+    # "-c"
     "-l 9"
     "-f \"$font, $menu_font_size\""
     "-N $norm_bg"
