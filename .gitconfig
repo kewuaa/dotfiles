@@ -1,3 +1,6 @@
 [user]
-	name = kewuaa
-	email = 1692525710@qq.com
+    name = kewuaa
+    email = 1692525710@qq.com
+
+[includeIf "gitdir:~/PDD/"]
+    path = "~/PDD/.gitconfig"
